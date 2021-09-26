@@ -14,21 +14,19 @@ https://littleosbook.github.io/
 | [4](references#4) | https://web.archive.org/web/20160412174753/http://www.jamesmolloy.co.uk/tutorial_html/index.html
 web archive of JamesMolloy kernel development
 | | unfilled |
-| [5](references#5) | https://web.archive.org/web/20160412174753/http://www.jamesmolloy.co.uk/tutorial_html/index.html
-web archive of JamesMolloy kernel development
+| [5](references#5) | http://rosettacode.org/wiki/Category:C I'm not sure hot to cite this but it seems useful
 | | unfilled |
-| [6](references#6) | https://web.archive.org/web/20160412174753/http://www.jamesmolloy.co.uk/tutorial_html/index.html
-web archive of JamesMolloy kernel development
+| [6](references#6) | UKEssays. (November 2018). Assistive Technology for Differently-Abled Learners. Retrieved from https://www.ukessays.com/essays/technology/assistive-technology-for-differently-abled-learners.php?vref=1
 | | unfilled |
-| [7](references#7) | https://web.archive.org/web/20160412174753/http://www.jamesmolloy.co.uk/tutorial_html/index.html
-web archive of JamesMolloy kernel development
+| [7](references#7) | "Writing an RTOS From Scratch!" Feb 15, 2019
+https://medium.com/another-one-bytes-the-dust/writing-an-rtos-part-1-introduction-2157e9489d23
+should I decide to try and focus on a a smaller scale topic.
 | | unfilled |
-| [8](references#8) | https://web.archive.org/web/20160412174753/http://www.jamesmolloy.co.uk/tutorial_html/index.html
-web archive of JamesMolloy kernel development
+| [8](references#8) | https://www.freertos.org/tutorial/solution1.html
+I'm not sure how to cite this one either yet.
 | | unfilled |
-| [9](references#9) | https://web.archive.org/web/20160412174753/http://www.jamesmolloy.co.uk/tutorial_html/index.html
-web archive of JamesMolloy kernel development
+| [9](references#9) | https://github.com/dgreif/ring
+just a resource on a ring api if I decided to look at the embedded rtos on that
 | | unfilled |
-| [10](references#10) | https://web.archive.org/web/20160412174753/http://www.jamesmolloy.co.uk/tutorial_html/index.html
-web archive of JamesMolloy kernel development
+| [10](references#10) |
 | | unfilled |
