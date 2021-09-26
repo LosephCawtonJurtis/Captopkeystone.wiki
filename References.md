@@ -11,5 +11,24 @@ https://www.nand2tetris.org/
 https://littleosbook.github.io/
 2015-01-19 
 | | unfilled |
-| [4](references#4) | 
-| |
+| [4](references#4) | https://web.archive.org/web/20160412174753/http://www.jamesmolloy.co.uk/tutorial_html/index.html
+web archive of JamesMolloy kernel development
+| | unfilled |
+| [5](references#5) | https://web.archive.org/web/20160412174753/http://www.jamesmolloy.co.uk/tutorial_html/index.html
+web archive of JamesMolloy kernel development
+| | unfilled |
+| [6](references#6) | https://web.archive.org/web/20160412174753/http://www.jamesmolloy.co.uk/tutorial_html/index.html
+web archive of JamesMolloy kernel development
+| | unfilled |
+| [7](references#7) | https://web.archive.org/web/20160412174753/http://www.jamesmolloy.co.uk/tutorial_html/index.html
+web archive of JamesMolloy kernel development
+| | unfilled |
+| [8](references#8) | https://web.archive.org/web/20160412174753/http://www.jamesmolloy.co.uk/tutorial_html/index.html
+web archive of JamesMolloy kernel development
+| | unfilled |
+| [9](references#9) | https://web.archive.org/web/20160412174753/http://www.jamesmolloy.co.uk/tutorial_html/index.html
+web archive of JamesMolloy kernel development
+| | unfilled |
+| [10](references#10) | https://web.archive.org/web/20160412174753/http://www.jamesmolloy.co.uk/tutorial_html/index.html
+web archive of JamesMolloy kernel development
+| | unfilled |
