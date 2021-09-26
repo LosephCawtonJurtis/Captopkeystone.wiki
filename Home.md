@@ -11,3 +11,5 @@ Welcome to the Captopkeystone wiki!
 ![mindmupsucks](https://user-images.githubusercontent.com/54682392/134790233-3d9304c0-5d2d-401a-9d44-573eaeb354cc.png)
 
 [[References]]
+
+[[Milestones]]
