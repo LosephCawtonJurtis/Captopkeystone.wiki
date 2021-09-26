@@ -2,7 +2,9 @@
 
 writing an operating system from scratch
 
-a long letter to Joe Eastman that I never sent because I'm worried I sound arrogant or otherwise dumb in it but does outline the idea fairly comprehensively:
+## Description
+
+_a long letter to Joe Eastman that I never sent because I'm worried I sound arrogant or otherwise dumb in it but does outline the idea fairly comprehensively:_
 
 All of the capstone projects on the list seemed exceedingly boring. To be absolutely clear I do not mean boring as in I don’t want to put in the work. I’m fine with doing boring work and I expect there will be a lot of it in whatever I choose. For my capstone however I really really want to think of something original and noteworthy. Every idea I’ve come up with so far has suffered from the same generally uninteresting issue. But I finally thought of something that might be cool.
 
