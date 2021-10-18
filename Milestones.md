@@ -30,7 +30,7 @@ The final of the three weeks will be focused on architecture(pffft, aight) and t
 
 The demonstration that I hope to construct by the end of this stretch is the barebones of a working computer system but this will include little to no software available which I will begin working with upon the next stretch.
 
-Useful resources:
+### Useful resources:
 
 [Ben eaters website](https://eater.net/) creates hardware tutorials that help with comprehension of logical implementations
  
