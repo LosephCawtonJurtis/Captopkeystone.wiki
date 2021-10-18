@@ -15,3 +15,25 @@ http://www.staroceans.org/kernel-and-driver/Assembly%20Language%20Step-By-Step%2
 
 assembly with linux
 
+## Milestone 2
+
+### Description:
+Well the last milestone was a complete bust accept for one aspect which was the Nand to Tetris course on Corsera. This is comprehensive guide to constructing a programable computer from the most fundamental elements. All of the goals from the previous milestone were replaced with learn the fundamental logic gates and how to design them. Additionally how to write them in Hardware Description Language(HDL) for a hardware emulator to simulate their innerworkings. Had this been the goal from the beginning then the last milestone would have surely been a roaring success.
+
+For this milestone I'm going to complete 5 weeks of the course in the next three weeks which I'm going to with a hint of arrogance believe to be an easy task. This should get us all the way from Nand to assembler.
+
+The first of the next three weeks will be dedicated to writing my own Arithmetic Logic Unit(ALU) from the gates that I have already made.
+
+The Next week will be comprised of working on the rest of the Central Processing Unit(CPU) Including Memory with a subsect including registers. Additionally this week will be dedicated to interacting with the aforementioned CPU via Machine Language. 
+
+The final of the three weeks will be focused on architecture(pffft, aight) and the assembler(Eek)
+
+The demonstration that I hope to construct by the end of this stretch is the barebones of a working computer system but this will include little to no software available which I will begin working with upon the next stretch.
+
+Useful resources:
+
+[Ben eaters website](https://eater.net/) creates hardware tutorials that help with comprehension of logical implementations
+ 
+
+
+
