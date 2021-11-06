@@ -33,6 +33,18 @@ The demonstration that I hope to construct by the end of this stretch is the bar
 ### Useful resources:
 
 [Ben eaters website](https://eater.net/) creates hardware tutorials that help with comprehension of logical implementations
+
+## Milestone 3
+
+Ruh Roh, midterms rocked my shit and nothing has happened and that deadline's coming quick. in an unfortunately fortunate turn of events I definitely over extended my self in the last milestone. Now that we're catching up on work in other aspects of my life the next week's milestone will will be dedicated to smashing the next two weeks worth of courses. Respectively these weeks include learning more about boolean arithmetic and constructing the ALU, then in week three I'll be constructing Random Access Memory.
+
+## Milestone 4
+
+continuing my rate of two weeks a week I'll start with week four which consists of learning about machine language followed by week five which is architecture, it is here that I'll start assembling the pieces I've been building.
+
+## Milestone 5
+
+ 
  
 
 
