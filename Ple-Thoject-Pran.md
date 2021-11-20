@@ -64,7 +64,19 @@ The course provides a suit of tools to help prototype the chips, chip-sets, and 
 for more information on the tool suit as well as tutorials on using them this is the original page that these descriptions were retrieved from.
 https://www.nand2tetris.org/software
 
+# Plan
 
+_This will be expanded upon as progress is made and phases are completed_ 
+
+This project will be divided into phases. As of now there are three primary phases but the third may be expanded,shrunk, or further divided.
+
+## Phase 1
+
+This Phase is simply the first 6 chapters of the course, as mentioned above. These chapters are primarily about developing hardware culminating in very basic software generation abilities
+
+## Phase 2
+
+## Phase 3
 
 12 chapters two wiki entries per chapter one for content and one describing the programming project
 
