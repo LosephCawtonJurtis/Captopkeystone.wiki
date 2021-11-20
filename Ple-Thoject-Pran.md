@@ -25,6 +25,45 @@ I've enrolled in two courses provided on coursera by the Hebrew University of Je
 
 [[(12) Operating system]]
 
+The first two phases of this project will be divided into phase 1 comprised of chapters 1-6 as well phase 2 chapters 7-12. Progress on these early phases will be recorded in the pages linked above.
+
+# Tools utilized
+
+The course provides a suit of tools to help prototype the chips, chip-sets, and systems that will be designed throughout the course.
+
+### Hardware simulator
+
+"Simulates and tests logic gates and chips implemented in the HDL (Hardware Description Language) described in the book. Used in hardware construction projects."
+
+### CPU Emulator
+
+"Emulates the operation of the Hack computer system. Used to test and run programs written in the Hack machine language, in both its binary and assembly versions."
+
+### VM Emulator
+
+"Emulates the operation of our virtual machine (similar to Java's JVM); used to run and test programs written in the VM language (similar to Java's Bytcode)."
+
+### Assembler
+
+"Translates programs from the Hack assembly language to Hack binary code. The resulting code can be executed directly on the Computer chip (in the hardware simulator), or emulated on the supplied CPU Emulator (much faster and more convenient)."
+
+### Compiler
+
+"Translates programs written in Jack (a simple, Java-like object-based language) into VM code. The resulting code can run on the supplied VM Emulator. Alternatively, the VM code can be translated further by the supplied VM translatorinto Hack assembly code that can then be executed on the supplied CPU Emulator."
+
+### Operating system
+
+"Two OS implementations are supplied: (i) a collection of eight .vm class files, written originally in Jack (just like Unix is written in C), and (ii) a faster implementation of all the OS services, embedded in the supplied VM Emulator."
+
+### Text Comparer
+
+"This utility checks if two input text files are identical, up to white space differences. Used in various projects. In Unix use "diff" instead."
+
+## information about the tool suite
+
+for more information on the tool suit as well as tutorials on using them this is the original page that these descriptions were retrieved from.
+https://www.nand2tetris.org/software
+
 
 
 12 chapters two wiki entries per chapter one for content and one describing the programming project
