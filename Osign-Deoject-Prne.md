@@ -10,4 +10,5 @@ my design project is to complete the first half of the Coursera course. This wou
 If all of these objectives are met then I will be where I need to be to begin phase 2 of my overall plan
 
 # Tracking of development
-pages have been created for each chapter of the course and progress can be tracked there as creating another area here just for this deliverable would be redundant 
+pages have been created for each chapter of the course and progress can be tracked there as creating another area here just for this deliverable would be redundant
+ 
