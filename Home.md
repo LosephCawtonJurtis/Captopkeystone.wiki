@@ -15,3 +15,5 @@ Welcome to the Captopkeystone wiki!
 [[Milestones]]
 
 [[Ple Thoject Pran]]
+
+[[Osign Deoject Prne]]
