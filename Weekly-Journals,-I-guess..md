@@ -1,0 +1,4 @@
+### 12/1/2021
+Joe emphasized something like this for weekly updates, I don't think he meant for it to be as informal or un-good as it's going to be but regardless this week I setup github desktop and uploaded all of the project files to github so now I can very easily work on it from any system. I had definitely been using "the entire project is on my system at home" as an excuse and using github for its intended purpose is so helpful that if I had done this when I started the project I probably wouldn't be an entire semester behind on work for it. So that's nice to think about.
+
+Additionally I'm just about done with chapter 2 so documentation for those first two chapters will be coming soon.
