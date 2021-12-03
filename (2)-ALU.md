@@ -1,1 +1,5 @@
-### 
+# ALU
+
+This second project is about implementing 5 more gates. Additionally the chapter explained how negative numbers and 2's compliment works with binary and I now possess a give or take 45% concrete understanding of this topic. This chapter culminates in the creation of the Arithmetic Logic Unit which will become the computational brain of the CPU. This gate/chip is different from the other gates in that it can perform numerous different functions on multiple inputs where as every other chip so far has just performed a single action on a given number of inputs. This one can select between multiple.
+
+Thankfully most of the functionality that the ALU computes has already been created in the previous project. Those that haven't are simple to implement the difficult part is just stringing it all together into one chip. Diagrams are below. or will be below if I haven't finished uploading them yet.
