@@ -22,7 +22,7 @@ Machine language is almost interchangeable with binary and is the instructions a
 
 ## Operating System
 
-Operating systems can sort of be thought of as an interpreter for the user. They control all of the process that run below the surface in a manner compliant with the way the user tells them to. The earliest one was the GM-NAA I/O created in 1956 by Robert L. Patrick and was produced by General Motors for the current IBM system of the time.
+Operating systems can sort of be thought of as an interpreter for the user. They control all of the process that run below the surface in a manner compliant with the way the user tells them to. The earliest one was the GM-NAA I/O created in 1956 by Robert L. Patrick and was produced by General Motors for the current IBM system of the time.(GM-Naa I/O)
 
 
 
@@ -34,3 +34,5 @@ Operating systems can sort of be thought of as an interpreter for the user. They
 “Von Neumann Architecture.” Wikipedia, Wikimedia Foundation, 17 Nov. 2021, https://en.wikipedia.org/wiki/Von_Neumann_architecture. 
 
 “EDSAC.” Wikipedia, Wikimedia Foundation, 11 Nov. 2021, https://en.wikipedia.org/wiki/EDSAC. 
+
+“GM-Naa I/O.” Wikipedia, Wikimedia Foundation, 17 Aug. 2021, https://en.wikipedia.org/wiki/GM-NAA_I/O#:~:text=The%20GM%2DNAA%20I%2FO,Mock%20of%20North%20American%20Aviation. 
