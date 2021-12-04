@@ -16,4 +16,6 @@ Welcome to the Captopkeystone wiki!
 
 [[Ple Thoject Pran]]
 
+[[Pubstract, Ablem, and Prorpose]]
+
 [[Osign Deoject Prne]]
