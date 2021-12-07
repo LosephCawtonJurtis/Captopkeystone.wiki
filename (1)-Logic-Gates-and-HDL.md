@@ -25,6 +25,10 @@ the project itself is using this language to implement 16 extremely basic logic 
 ### Not16
 ![](https://user-images.githubusercontent.com/54682392/145065557-1cafddf7-8b6b-4af0-8e24-09c8d199b580.png)
 
+Above you can see that Not16 does not have a visual representation. This is because Not16 is literally just 16 Not gates and well, you can very easily figure out what a visual representation of that would look like. This is also the route I'll take for each gate visualization that is the same as another gate being duplicated.
+
+# _**Also I would like to make explicitly clear once again that this hdl language is barely analogous to a real hdl language and as such does not include functionality like loops. Any one who has ever programmed will look at the above image and be horrified but that is absolutely the best this language can do here. This is not my fault.**_
+
 ### And16
 ![](https://user-images.githubusercontent.com/54682392/144594227-7a03e78d-032e-4c5d-a9a0-5cbd2e0d6416.png)
 
@@ -52,6 +56,5 @@ _Alright by this point I think I was just being dumb because I was kind of burnt
 
 
 
-Above you can see that And16 does not have a visual representation. This is because And16 is literally just 16 And gates and well, the game I was using to draw up the first five gates only had those 5 as options so the rest of the visual representations are in my notebook and taking pictures of them to then upload here and document sounds like a whole lot of effort for a whole lot of not very much and so I won't.
 
-# _**Also I would like to make explicitly clear once again that this hdl language is barely analogous to a real hdl language and as such does not include functionality like loops. Any one who has ever programmed will look at the above image and be horrified but that is absolutely the best this language can do here. This is not my fault.**_
+
