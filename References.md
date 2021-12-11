@@ -29,4 +29,9 @@ I'm not sure how to cite this one either yet.
 just a resource on a ring api if I decided to look at the embedded rtos on that
 | | unfilled |
 | [10](references#10) |
+
+
+
+https://csc-knu.github.io/sys-prog/books/Andrew%20S.%20Tanenbaum%20-%20Operating%20Systems.%20Design%20and%20Implementation.pdf this needs to go in there some where
+
 | | unfilled |
