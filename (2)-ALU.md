@@ -13,3 +13,6 @@ This is just for simplicity sake I did not actually implement this in HDL code
 
 ALU
 ![](https://user-images.githubusercontent.com/54682392/145733128-51214cef-b882-4e4e-b0c9-dce772eb3717.jpg)
+
+Implementation in HDL
+![](https://user-images.githubusercontent.com/54682392/145733234-8e68b1d7-788b-4a3e-9806-de51842baff8.png)
