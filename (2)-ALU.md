@@ -9,7 +9,7 @@ ALU Truth Table
 
 Unary ALU
 ![](https://user-images.githubusercontent.com/54682392/145733126-5716b145-d538-4975-b1a4-c179c319e898.jpg)
-This is just for simplicity sake I did not actually implement this in HDL code
+This is just for simplicity sake I did not actually implement this as a separate chip in HDL code
 
 ALU
 ![](https://user-images.githubusercontent.com/54682392/145733128-51214cef-b882-4e4e-b0c9-dce772eb3717.jpg)
