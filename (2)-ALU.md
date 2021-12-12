@@ -16,3 +16,6 @@ ALU
 
 Implementation in HDL
 ![](https://user-images.githubusercontent.com/54682392/145733234-8e68b1d7-788b-4a3e-9806-de51842baff8.png)
+
+for presentation
+![](https://user-images.githubusercontent.com/54682392/145733515-b3eff740-fc2e-4dfe-8a53-6cd1fb6c349d.png)
