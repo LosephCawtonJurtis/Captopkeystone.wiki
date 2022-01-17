@@ -51,6 +51,7 @@ https://github.com/LosephCawtonJurtis/Captopkeystone/issues/3
 
 
 Expandable view of plan ^
+
 if I can get all of this done by the end of January I'll consider that a success for this milestone.
 
  
