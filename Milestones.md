@@ -47,7 +47,7 @@ Welcome to the first real milestone, I don't know what was written above and I d
 I presently find myself about 3 weeks behind schedule and so I've added up the expected time remaining and put it into a planning page below.
 ![milestone 5 plan](https://user-images.githubusercontent.com/54682392/149788251-d8d2f469-b1c4-4db6-95ba-c4d7300598bb.png)
 
-[https://github.com/LosephCawtonJurtis/Captopkeystone/issues/3](expandable view of plan)
+https://github.com/LosephCawtonJurtis/Captopkeystone/issues/3
 
 
 Expandable view of plan ^
