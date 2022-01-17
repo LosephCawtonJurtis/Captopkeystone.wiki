@@ -1,6 +1,7 @@
 Welcome to the Captopkeystone wiki!
 
 # Joseph Lawton's Capstone wiki
+[[Captain's Log]]
 
 ### Ideas
 
