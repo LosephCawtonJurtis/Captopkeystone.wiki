@@ -49,6 +49,7 @@ I presently find myself about 3 weeks behind schedule and so I've added up the e
 
 [https://github.com/LosephCawtonJurtis/Captopkeystone/issues/3](expandable view of plan)
 
+
 Expandable view of plan ^
 if I can get all of this done by the end of January I'll consider that a success for this milestone.
 
