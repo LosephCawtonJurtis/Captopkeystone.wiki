@@ -47,10 +47,7 @@ Welcome to the first real milestone, I don't know what was written above and I d
 I presently find myself about 3 weeks behind schedule and so I've added up the expected time remaining for [**Phase 1**](https://github.com/LosephCawtonJurtis/Captopkeystone/projects/1) and put it into a planning page below.
 ![milestone 5 plan](https://user-images.githubusercontent.com/54682392/149788251-d8d2f469-b1c4-4db6-95ba-c4d7300598bb.png)
 
-https://github.com/LosephCawtonJurtis/Captopkeystone/issues/3
-
-
-Expandable view of timing break down ^
+[expandable view of timing break down](https://github.com/LosephCawtonJurtis/Captopkeystone/issues/3)
 
 if I can get all of this done by the end of January I'll consider that a success for this milestone.
 
