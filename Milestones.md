@@ -42,7 +42,11 @@ Ruh Roh, midterms rocked my shit and nothing has happened and that deadline's co
 
 continuing my rate of two weeks a week I'll start with week four which consists of learning about machine language followed by week five which is architecture, it is here that I'll start assembling the pieces I've been building.
 
-## Milestone 5
+# Milestone '5' "Catch-up" 1/17/22
+Welcome to the first real milestone, I don't know what was written above and I don't want to go back and read it. everything listed above either did or didn't happen and no longer matters to me in any way shape or form. This is the beginning of the real work.
+I presently find myself about 3 weeks behind schedule and so I've added up the expected time remaining and put it into a planning page below.
+![milestone 5 plan](https://user-images.githubusercontent.com/54682392/149788251-d8d2f469-b1c4-4db6-95ba-c4d7300598bb.png)
+if I can get all of this done by the end of January I'll consider that a success for this milestone.
 
  
  
