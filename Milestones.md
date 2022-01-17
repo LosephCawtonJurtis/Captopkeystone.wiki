@@ -46,6 +46,8 @@ continuing my rate of two weeks a week I'll start with week four which consists 
 Welcome to the first real milestone, I don't know what was written above and I don't want to go back and read it. everything listed above either did or didn't happen and no longer matters to me in any way shape or form. This is the beginning of the real work.
 I presently find myself about 3 weeks behind schedule and so I've added up the expected time remaining and put it into a planning page below.
 ![milestone 5 plan](https://user-images.githubusercontent.com/54682392/149788251-d8d2f469-b1c4-4db6-95ba-c4d7300598bb.png)
+[https://github.com/LosephCawtonJurtis/Captopkeystone/issues/3](expandable view of plan)
+Expandable view of plan ^
 if I can get all of this done by the end of January I'll consider that a success for this milestone.
 
  
