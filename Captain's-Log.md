@@ -12,5 +12,6 @@ Over the break I fully intended to complete the remaining sections of phase 1 as
 `Team Mascot Status:`
 
 Michael Verde is doing well and has recently returned from a trip to Las Vegas. I hear that while in Vegas Michael was granted the opportunity to drive or in some way operate a tank. I'm sure he must be very happy. Here's to Big Mike.
-Notice of Consent:
+
+`Notice of Consent:`
 ![](https://user-images.githubusercontent.com/54682392/149779339-ee675bf0-78f3-496e-931b-e41c43c15565.png)
