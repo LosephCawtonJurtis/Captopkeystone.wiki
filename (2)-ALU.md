@@ -17,10 +17,11 @@ ALU
 Implementation in HDL
 ![](https://user-images.githubusercontent.com/54682392/145733234-8e68b1d7-788b-4a3e-9806-de51842baff8.png)
 
-for presentation
+for presentation, golly gee 2's compliment still makes no sense
 ![](https://user-images.githubusercontent.com/54682392/145733515-b3eff740-fc2e-4dfe-8a53-6cd1fb6c349d.png)
 
-Other chips made in this chapter:
+
+## Other chips made in this chapter:
 
 Half Adder
 ![](https://user-images.githubusercontent.com/54682392/150275183-d36d06c9-34c7-4a29-94f9-cd2074c13d1e.png)
