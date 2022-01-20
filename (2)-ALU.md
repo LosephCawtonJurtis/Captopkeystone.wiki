@@ -36,5 +36,5 @@ I didn't have a diagram on hand and I didn't want to reconstruct a decent one in
 It's literally just a half adder with 15 full adders on the end and the final carry bit set to off(I think though that part might not matter I made it a while If I want to know for sure I'll read an hdl)
 
 Inc16
-https://user-images.githubusercontent.com/54682392/150275894-60d4c6ff-8072-44b5-a3a5-24abe10ddf68.png
+![](https://user-images.githubusercontent.com/54682392/150275894-60d4c6ff-8072-44b5-a3a5-24abe10ddf68.png)
 In this diagram I used an inputless nand gate to give basically a positive unchanging electrical signal this is not how human people create this chip, but the b input would just be set to one so that is accurate.
