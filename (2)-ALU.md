@@ -19,3 +19,21 @@ Implementation in HDL
 
 for presentation
 ![](https://user-images.githubusercontent.com/54682392/145733515-b3eff740-fc2e-4dfe-8a53-6cd1fb6c349d.png)
+
+Other chips made in this chapter:
+
+Half Adder
+![](https://user-images.githubusercontent.com/54682392/150275183-d36d06c9-34c7-4a29-94f9-cd2074c13d1e.png)
+
+Full Adder
+![](https://user-images.githubusercontent.com/54682392/150275236-fb465a7a-1c5c-436d-81b6-eea4653d326f.png)
+
+Add16
+
+I didn't have a diagram on hand and I didn't want to reconstruct a decent one in NandGame(the visual aid game that was made to go along with the course that someone else created and most of my diagrams are from) so I made a bad one in paint. Enjoy.
+![](https://user-images.githubusercontent.com/54682392/150275651-91a3575f-b8a9-4d5a-bf2b-e488e7913a37.png)
+It's literally just a half adder with 15 full adders on the end and the final carry bit set to off(I think though that part might not matter I made it a while If I want to know for sure I'll read an hdl)
+
+Inc16
+https://user-images.githubusercontent.com/54682392/150275894-60d4c6ff-8072-44b5-a3a5-24abe10ddf68.png
+In this diagram I used an inputless nand gate to give basically a positive unchanging electrical signal this is not how human people create this chip, but the b input would just be set to one so that is accurate.
