@@ -170,7 +170,8 @@ M=0
 @i
 M=0
 @UPDATE
-0;JMP```
+0;JMP
+```
 
 This program checks to see if the user is interacting in anyway with the keyboard and if they are it fills the screen. Both the Keyboard and screen are handled be their own specific memory maps stored in ram that aren't used for anything else. The keyboard only requires one 16 bit register as 16 bits is more than enough combinations to account for ever possible key press. The screen however requires much more and has an entire chunk of memory named the screen memory map. what this program does is check to see if the register corresponding to the keyboard is above one, as this would mean one or more keys are being pressed, if it is then it loops through every register in the screen memory map and sets them to -1(resulting in a register of all 1's) as each bit in a register in the screen memory map correlates to a pixel on the screen. once this is complete the entire screen will be black.
 
