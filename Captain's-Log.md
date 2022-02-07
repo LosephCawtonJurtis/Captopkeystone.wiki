@@ -21,3 +21,9 @@ All of the information regarding use of the hack assembly language has been gath
 
 `Team Mascot status:`
 This week one of my friends posted in a group chat that it was going to be -30 degrees outside and big mike replied with "beach weather" isn't that nice? :)
+
+## Week 3, 2/6/2022: general progress report
+I finished my second assembly program and am now moving on to architecture. I discovered through out this project that my time estimates seem extremely off in both directions. My estimates for how long it would take to consume each video were about right but the amount of time I had to spend actually working on the project for this week which intimidated me a great deal was far under the expected. I think in total to complete the project I spent maybe an hour and a half. Which cuts my original estimate in half. despite that there was almost an entire week between when I completed the first program and when I completed the second. Which means the bulk of my time on this project is usually spent attempting to bully myself into continuing to work on it so as a side project I guess I just have to figure out how to hurt my self more efficiently and get more work done in a reasonable amount of time. :/
+
+`Team Mascot status:`
+Big mike has remained on radio silence this week but our thoughts and prayers are with him, I hope he's doing okay out there in the cold cold Vermont winter. I did hear that his roommates are currently constructing an igloo in their back yard.
