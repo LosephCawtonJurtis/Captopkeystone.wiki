@@ -27,3 +27,9 @@ I finished my second assembly program and am now moving on to architecture. I di
 
 `Team Mascot status:`
 Big mike has remained on radio silence this week but our thoughts and prayers are with him, I hope he's doing okay out there in the cold cold Vermont winter. I did hear that his roommates are currently constructing an igloo in their back yard.
+
+## Week 4, 2/16/2022: retrospective analysis 
+Week four was a tough one, preceding the completion date of sprint 1 with only a third of the goals completed I felt somewhat ungood. I managed to complete the introduction to the HACK asm language and fully document it. That was the first of my three goals completed, after that I managed to consume of the lectures for the assembling the hack architecture but was unable to complete the implementation. The development of the assembler remains completely untouched. In dealing with this complete failure to meet the deadline, moving forward I'll be scheduling time to work on the project and hopefully adhering to it to some degree at least.
+
+`Team Mascot status:`
+Big Mike was not with us this week. Hopefully he's out there somewhere. I can only guess as to what plans he has in store for us.
