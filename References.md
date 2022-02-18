@@ -35,3 +35,19 @@ just a resource on a ring api if I decided to look at the embedded rtos on that
 https://csc-knu.github.io/sys-prog/books/Andrew%20S.%20Tanenbaum%20-%20Operating%20Systems.%20Design%20and%20Implementation.pdf this needs to go in there some where
 
 | | unfilled |
+
+
+also Ali Hadi, love that guy
+
+new stuff for my second attempt at 410:
+
+https://dl.acm.org/doi/10.1145/1067627.806588 Observations on the development of an operating system
+
+Deutsch, L. P. and Taft, E. A., 'Requirements for an Experimental Programming Environment,' report # CSL-80-10, Xerox Corporation, Palo Alto Research Center, Palo Alto, 1980. -specifically a review of how the "pilot" operating system was developed but discusses the topic of general development and how decisions are made and then attempts to categorize operating systems into five destinct categories based off certain factors. might help me understand more about what goes into designing an operating system and if not at least I'll be able to categorize mine when I'm done.
+
+The Dorado: A High-performance Personal Computer, Three Papers. Technical Report CSL-81-1, Xerox Palo Alto Research Center, Palo Alto, California, January 1981 -an article detailing strategies for rapid prototyping of systems in experimental programming environments in order to increase efficiency and save on the rising cost of software in the 1980's. can provide insights on optimizations at the lower levels which I certainly won't be bothered to implement but may benefit from understanding.
+
+Lampson, B. W. and Sturgis, H. E., 'Reflections on an Operating System Design.' Communications of the ACM, vol. 19, no. 5, May 1976. -a short review detailing early operating system designs in regards to organizing the entire system into a sequence of layers with each layer building on the previous lower layer(in the same way that modern systems are constructed going from hardware, low-level programming, compiler, etc) as well as the issues that erupted when initializing this system and proposed solutions for rectifying them. My system doesn't have much design really left in it I simply follow the course and build it but this might give me insight into why it was desgign
+
+
+_Note_ you may have noticed that all of these articles are from the early 80s or before then which may sound outdated but actually melds surprisingly well with my system as the hardware I'm currently building in its simplicity closely resembles these systems in a variety of ways. Also generally speaking for the most part we've sort of got OS development figured out so they're aren't a whole lot of modern studies on the subject though I bet quantum computers will change that.
