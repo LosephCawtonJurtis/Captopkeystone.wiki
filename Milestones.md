@@ -51,6 +51,20 @@ I presently find myself about 3 weeks behind schedule and so I've added up the e
 
 if I can get all of this done by the end of January I'll consider that a success for this milestone.
 
+## Milestone 6 "sprint 2" 2/17/2022
+Deliverable statement: this sprint is still playing catch up. The best Case scenario is that I get up to the 3rd week of semester 2 in the nand2tetris course but primary goal is just getting up to week 1. this means finishing the Architecture implementation as well as the assembler and then moving on to actual OS development.
+* Architecture
+1. CPU
+2. ROM
+* Assembler
+1. Course work
+2. Implementation
+* Compiler pt 1
+1. Course work
+2. Implementation
+
+tasks to be updated and created in the project board.
+
  
  
 
