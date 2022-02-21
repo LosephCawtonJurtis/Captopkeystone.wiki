@@ -33,3 +33,9 @@ Week four was a tough one, preceding the completion date of sprint 1 with only a
 
 `Team Mascot status:`
 Big Mike was not with us this week. Hopefully he's out there somewhere. I can only guess as to what plans he has in store for us.
+
+## Week 5 2/16/2022: beginning of sprint 2
+Week 5 started with a rush from the complete failure of sprint one and now general memory assembly is complete, leaving just the CPU architecture to be implemented and then I'm moving on to the assembler. additionally this week was spent devising a plan for getting back on track and setting up how I want sprint 2 to go. as of right now I still have enough time to continue just doing 3 weeks of course work every three weeks but I'd like to move it up a little more so for sprint 2 I'd like to get at least 3 weeks of course work done.
+
+`team Mascot status:`
+Big Mike didn't show up to the cocktail party, we were all very sad but we know it's because he had very important work to be done.
