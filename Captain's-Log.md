@@ -40,5 +40,5 @@ Week 5 started with a rush from the complete failure of sprint one and now gener
 `team Mascot status:`
 Big Mike didn't show up to the cocktail party, we were all very sad but we know it's because he had very important work to be done.
 
-# Special moment to moment update that isn't part of the overarching captain's log 2/24/2022
+# Special moment to moment update that isn't part of the overarching captain's log 2/24/2022 3:08 AM
 `Holy Fuck. putting together the CPU is so fucking hard, I thought this was going to be easy because all of the parts were built and it was just assembling them. Holy Fuck this is genuinely taxing I'm in excruciating mental pain and when I go to sleep at night, all of my dreams revolve around an A register that can't tell the difference between an A or C instruction. My mind is blistering and I am experiencing extreme mental anguish.`
