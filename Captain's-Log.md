@@ -43,7 +43,7 @@ Big Mike didn't show up to the cocktail party, we were all very sad but we know 
 # Special moment to moment update that isn't part of the overarching captain's log 2/24/2022 3:08 AM
 `Holy Fuck. putting together the CPU is so fucking hard, I thought this was going to be easy because all of the parts were built and it was just assembling them. Holy Fuck this is genuinely taxing I'm in excruciating mental pain and when I go to sleep at night, all of my dreams revolve around an A register that can't tell the difference between an A or C instruction. My mind is blistering and I am experiencing extreme mental anguish.`
 
-# Week 6/27/2022: catch up work
+## Week 6/27/2022: catch up work
 The Architecture for the base system is almost completely done but not in the way I was hoping. It turns out that assembling a CPU requires a very large amount of logic that I simply wasn't ready or able to figure out on my own. I ended up having to use the solution to debug my code a lot and even then the only thing that got the system working was just utilizing the solution code and commenting my code out. This is antithetical to my original project goals but I now longer have time to continue working on the CPU itself and must move onto the assembler but on the bright side as soon as that's done I will have all of phase 1 complete.
 
 `Bg mike liked a post on Instagram that I also liked, love that guy.`
