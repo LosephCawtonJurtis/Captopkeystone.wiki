@@ -68,11 +68,13 @@ https://www.nand2tetris.org/software
 
 _This will be expanded upon as progress is made and phases are completed_ 
 
-This project will be divided into phases. As of now there are three primary phases but the third may be expanded,shrunk, or further divided.
+This project will be divided into phases. As of now there are three primary phases but the third may be expanded, shrunk, or further divided.
 
 ## Phase 1
 
 This Phase is simply the first 6 chapters of the course, as mentioned above. These chapters are primarily about developing hardware culminating in very basic software generation abilities. Updates on my progress throughout this phase can be found in the respective chapter journals listed above.
+
+In addition to completing the projects outlined in the course I'm also going to throw a couple of source meetings in the mix with the first one being Ali Hadi. upon completing the assembler I will have all of the architecture, base logic, and base functionality sorted out and will be meeting with Ali Hadi as he teaches SEC480 and I want to learn how my system compares with modern machines. I want to know what's the same? what's different? And those implementations that are different, why? and how do they function?
 
 ## Phase 2
 
