@@ -46,4 +46,9 @@ Big Mike didn't show up to the cocktail party, we were all very sad but we know 
 ## Week 6/27/2022: catch up work
 The Architecture for the base system is almost completely done but not in the way I was hoping. It turns out that assembling a CPU requires a very large amount of logic that I simply wasn't ready or able to figure out on my own. I ended up having to use the solution to debug my code a lot and even then the only thing that got the system working was just utilizing the solution code and commenting my code out. This is antithetical to my original project goals but I now longer have time to continue working on the CPU itself and must move onto the assembler but on the bright side as soon as that's done I will have all of phase 1 complete.
 
-`Bg mike liked a post on Instagram that I also liked, love that guy.`
+`Big mike liked a post on Instagram that I also liked, love that guy.`
+
+## Week 6/27/2022
+with the way the cpu went I was not terribly optimistic about the assembler but while I had numerous times where I struggled with getting something to work the way I wanted I never felt genuinely lost and I was able to get it working with out much help which felt good. It also served as a somewhat aggressive refresher on python that I didn't know I needed. The only thing that actually felt kind of like a let down with this project is that it does not seem similar enough to an actual assembler and I feel like there's still a lot I don't understand about how the assembler in a modern self contained system actually functions. Now that I've completed all of the lower level aspects of the system though I feel comfortable actually having my meeting with Ali to ask him questions about how this all compares to an actual modern system. Additionally the other real letdown was I didn't even start on chapter 7, the compiler which means the rest of the semester is going to be an even tighter time crunch which I am not looking forward too.
+
+`haven't heard from big mike in while now`
