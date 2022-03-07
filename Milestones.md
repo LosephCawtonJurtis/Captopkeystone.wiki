@@ -65,6 +65,15 @@ Deliverable statement: this sprint is still playing catch up. The best Case scen
 
 tasks to be updated and created in the project board.
 
+Milestone 2 wrap up update 3/7/2022 4:16 AM :
+cpu begrudgingly completed it's not good and I'm not proud of it but my deadline is quickly closing in and I have to deal with two capstone classes simultaneously so I bit the bullet on this one.
+
+The assembler was completed. This one revealed how much I've forgotten from python since my classes in it sophomore year but despite that I have it working well and despite the fact that not another soul on earth could ever decipher my code I'm actually very proud of this one.
+
+Compiler pt1 was not touched.
+
+documentation has not been comopleted, only a rough draft of the CPU exists but it's missing all of the parts that actually confused me so as of yet has not served its purpose.
+
  
  
 
