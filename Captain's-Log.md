@@ -52,3 +52,9 @@ The Architecture for the base system is almost completely done but not in the wa
 with the way the cpu went I was not terribly optimistic about the assembler but while I had numerous times where I struggled with getting something to work the way I wanted I never felt genuinely lost and I was able to get it working with out much help which felt good. It also served as a somewhat aggressive refresher on python that I didn't know I needed. The only thing that actually felt kind of like a let down with this project is that it does not seem similar enough to an actual assembler and I feel like there's still a lot I don't understand about how the assembler in a modern self contained system actually functions. Now that I've completed all of the lower level aspects of the system though I feel comfortable actually having my meeting with Ali to ask him questions about how this all compares to an actual modern system. Additionally the other real letdown was I didn't even start on chapter 7, the compiler which means the rest of the semester is going to be an even tighter time crunch which I am not looking forward too.
 
 `haven't heard from big mike in while now`
+
+## Week 8 3/20/2022: Retroactive update
+
+As week 8 was immediately followed by break I forgot to create an update for the week. Week 8 alongside break we're spent primarily on minor refactoring of the game plan in regards to the project as well as repository cleanup including sanitizing as well as documentation catchup. following this I'll be moving on to the more software orient half of the project which should be an interesting change up.
+
+`I saw big mike at a cocktail party, he tried my bloody marry and said it was "okay" then he gave me a sip of his 'old fashioned' and I thought I was going to die.`
