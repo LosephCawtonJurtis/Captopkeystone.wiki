@@ -74,7 +74,7 @@ Compiler pt1 was not touched.
 
 documentation has not been completed, only a rough draft of the CPU exists but it's missing all of the parts that actually confused me so as of yet has not served its purpose.
 
-## Milestone 7 Diving into software  
+## Milestone 7 Diving into software 3/20/2022  
 With the hardware aspect of the project finally complete I'm now moving onto developing the higher-level systems that allow the machine to be useful for actual computing tasks and elevate it a little beyond that of a calculator. Tasks involved in this sprint are outlined below
 
 * Documentation catchup
