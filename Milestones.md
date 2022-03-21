@@ -72,10 +72,17 @@ The assembler was completed. This one revealed how much I've forgotten from pyth
 
 Compiler pt1 was not touched.
 
-documentation has not been comopleted, only a rough draft of the CPU exists but it's missing all of the parts that actually confused me so as of yet has not served its purpose.
+documentation has not been completed, only a rough draft of the CPU exists but it's missing all of the parts that actually confused me so as of yet has not served its purpose.
 
- 
- 
+## Milestone 7 Diving into software  
+With the hardware aspect of the project finally complete I'm now moving onto developing the higher-level systems that allow the machine to be useful for actual computing tasks and elevate it a little beyond that of a calculator. Tasks involved in this sprint are outlined below
+
+* Documentation catchup
+ -having completed some of this over break the remaining documentation can easily be completed in a day
+* Further and final dive into the HACK machine language
+* introduction to VM stack arithmetic 
+* Begin Developing the JACK programing language
+
 
 
 
