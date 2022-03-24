@@ -51,3 +51,7 @@ Lampson, B. W. and Sturgis, H. E., 'Reflections on an Operating System Design.' 
 
 
 _Note_ you may have noticed that all of these articles are from the early 80s or before then which may sound outdated but actually melds surprisingly well with my system as the hardware I'm currently building in its simplicity closely resembles these systems in a variety of ways. Also generally speaking for the most part we've sort of got OS development figured out so they're aren't a whole lot of modern studies on the subject though I bet quantum computers will change that.
+
+Nison, Noam, and Shimon Schocken. “Home.” nand2tetris, https://www.nand2tetris.org/. 
+
+The homepage for the online course I'm taking. Going from bare components using essentially relays to create logic gates to assembling more complex chips to writing your own software to run on this hardware. The course is exceedingly comprehensive in what it covers and as such comprises the backbone of my capstone research project.
