@@ -55,3 +55,7 @@ _Note_ you may have noticed that all of these articles are from the early 80s or
 Nison, Noam, and Shimon Schocken. “Home.” nand2tetris, https://www.nand2tetris.org/. 
 
 The homepage for the online course I'm taking. Going from bare components using essentially relays to create logic gates to assembling more complex chips to writing your own software to run on this hardware. The course is exceedingly comprehensive in what it covers and as such comprises the backbone of my capstone research project.
+
+“Von Neumann Architecture.” Computer Science GCSE GURU, 16 Apr. 2019, https://www.computerscience.gcse.guru/theory/von-neumann-architecture. 
+
+An easily digestible overview of the Von Neumann Architecture. This is the architecture that my system is based upon and is still used in many modern computer systems. This reference is only being used to round out my personal understanding and help me explain more concisely how my system operates.
