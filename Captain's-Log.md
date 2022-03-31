@@ -58,3 +58,9 @@ with the way the cpu went I was not terribly optimistic about the assembler but 
 As week 8 was immediately followed by break I forgot to create an update for the week. Week 8 alongside break we're spent primarily on minor refactoring of the game plan in regards to the project as well as repository cleanup including sanitizing as well as documentation catchup. following this I'll be moving on to the more software orient half of the project which should be an interesting change up.
 
 `I saw big mike at a cocktail party, he tried my bloody marry and said it was "okay" then he gave me a sip of his 'old fashioned' and I thought I was going to die.`
+
+## Week 9 3/31/2022: Retroactive update  
+
+Week 9 wasn't as productive as it could have been because I had to delegate a lot of time to catching up in my other classes but I still got one project done and am almost finished with a second. If I can finish the third in this coming week then this will be the first milestone this semester where I hit all of my goals.
+
+`Big Mike is moving to boston some time, that's neat.`
