@@ -41,7 +41,7 @@ Week 5 started with a rush from the complete failure of sprint one and now gener
 Big Mike didn't show up to the cocktail party, we were all very sad but we know it's because he had very important work to be done.
 
 # Special moment to moment update that isn't part of the overarching captain's log 2/24/2022 3:08 AM
-`Holy Fuck. putting together the CPU is so fucking hard, I thought this was going to be easy because all of the parts were built and it was just assembling them. Holy Fuck this is genuinely taxing I'm in excruciating mental pain and when I go to sleep at night, all of my dreams revolve around an A register that can't tell the difference between an A or C instruction. My mind is blistering and I am experiencing extreme mental anguish.`
+`I thought this was going to be easy because all of the parts were built and it was just assembling them. This is genuinely taxing I'm in excruciating mental pain and when I go to sleep at night, all of my dreams revolve around an A register that can't tell the difference between an A or C instruction. My mind is blistering and I am experiencing extreme mental anguish.`
 
 ## Week 6 2/27/2022: catch up work
 The Architecture for the base system is almost completely done but not in the way I was hoping. It turns out that assembling a CPU requires a very large amount of logic that I simply wasn't ready or able to figure out on my own. I ended up having to use the solution to debug my code a lot and even then the only thing that got the system working was just utilizing the solution code and commenting my code out. This is antithetical to my original project goals but I now longer have time to continue working on the CPU itself and must move onto the assembler but on the bright side as soon as that's done I will have all of phase 1 complete.
@@ -64,3 +64,7 @@ As week 8 was immediately followed by break I forgot to create an update for the
 Week 9 wasn't as productive as it could have been because I had to delegate a lot of time to catching up in my other classes but I still got one project done and am almost finished with a second. If I can finish the third in this coming week then this will be the first milestone this semester where I hit all of my goals.
 
 `Big Mike is moving to boston some time, that's neat.`
+
+## Week 10
+
+I can't remember the date this was for but at this time I decided to focus solely on completing the course. I wasn't able to. I managed to write a functional vm translator and start on the compiler but I simply lack the programming background to complete it.
