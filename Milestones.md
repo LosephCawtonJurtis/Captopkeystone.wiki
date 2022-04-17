@@ -87,10 +87,10 @@ With the hardware aspect of the project finally complete I'm now moving onto dev
 
 I'm stuck on the compiler. completely. I have to go back and relearn python
 
-*python
-*tokenizer 
-*parser
-*finalize compiler
+* python
+* tokenizer 
+* parser
+* finalize compiler
 
 
 
