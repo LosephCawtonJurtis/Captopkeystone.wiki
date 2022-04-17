@@ -83,6 +83,15 @@ With the hardware aspect of the project finally complete I'm now moving onto dev
 * introduction to VM stack arithmetic 
 * Begin Developing the JACK programing language
 
+## Milestone 8 relearning python
+
+I'm stuck on the compiler. completely. I have to go back and relearn python
+
+*python
+*tokenizer 
+*parser
+*finalize compiler
+
 
 
 
