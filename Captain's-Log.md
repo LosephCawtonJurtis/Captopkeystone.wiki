@@ -65,6 +65,10 @@ Week 9 wasn't as productive as it could have been because I had to delegate a lo
 
 `Big Mike is moving to boston some time, that's neat.`
 
-## Week 10
+## Week 10 
 
 I can't remember the date this was for but at this time I decided to focus solely on completing the course. I wasn't able to. I managed to write a functional vm translator and start on the compiler but I simply lack the programming background to complete it.
+
+## Week 11 and 12 4/19/22: VM translator and intro to JACK
+
+Over this period of time I learned that I'm no where near as proficient in python as I though I was. Despite my incredibly lacking python knowledge I managed to write a VM translator program that can parse lines of VM code and output the correlating assembly to manipulate the stack in the correct manner. This was an extremely taxing process but the reward was a third module that consisted of simply learning the JACK programming language which was far more relaxing. This was not relaxing enough to prepare me for the hell that is writing your own compiler. 
