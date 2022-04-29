@@ -29,4 +29,5 @@ The following chips are all expansions of this same layout with different bus ad
 
 `PC`  
 Finally the program counter is simply a chip that increments on a set cycle if it's load bit is set to true and can be flushed if it's reset bit is set to true
+
 ![](https://user-images.githubusercontent.com/54682392/165876052-3bbb158d-8dc5-43e6-b0c2-3f6bffedb879.png)
